@@ -22,7 +22,7 @@ This repository provides two companion single-file HTML dashboards for teaching,
 - **AI in Universities Presentation for TIAA**  
   <https://democratizing-data-science.github.io/ISARI/docs/AI_in_Universities_Interactive_Story.html>
 
-  - **Multimodal prompt Studio for SAGE**  
+- **Multimodal prompt Studio for SAGE**  
   <https://democratizing-data-science.github.io/ISARI/docs/ISARI_Multimodal_Prompt_Studio.html>  
   
 Together, these dashboards provide a public-facing methodological and technical ecosystem for researchers, instructors, students, workshop participants, and research teams interested in privacy-conscious local AI, interpretive accountability, no-code qualitative data science, and ethical mixed-methods integration.
